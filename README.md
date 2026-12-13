@@ -70,3 +70,7 @@ This repository is an evolving record of interferometer design, fabrication, and
 | **Optical characterization** | Proposed fiber-array and dual-detector verification architecture | Alignment tests, reference-path measurements, and measured two-output spectra |
 
 **Evidence convention:** simulated predictions, fabricated structures, instrument observations, and validated optical performance are distinct evidence levels. At present, complete optical transmission and chip readout are not validated. Future entries should identify dates, device variants, measurement controls, and supporting files when public disclosure is permitted.
+
+## Copyright
+
+© Jun Young Hong. All rights reserved. No license is granted to copy, modify or redistribute the text or figures in this repository. Please ask before reusing any figure.
